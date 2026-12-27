@@ -1,0 +1,10 @@
+{
+  "name": "經典吃豆人 PAC-MAN",
+  "short_name": "PAC-MAN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d20",
+  "theme_color": "#080d20",
+  "description": "免費可玩的經典吃豆人迷宮遊戲",
+  "icons": []
+}
